@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-rgb: 248, 250, 252;
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: rgb(var(--background-rgb));
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Admin-specific styles */
+.sidebar {
+  @apply bg-gray-900 text-white h-screen w-64 fixed left-0 top-0;
+}
+
+.main-content {
+  @apply ml-64 p-8;
+}
